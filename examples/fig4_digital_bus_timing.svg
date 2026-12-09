@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="244mm" height="136mm" viewBox="0 0 518.74 289.134" role="img" aria-labelledby="title desc">
+<title id="title">2T0C memory interface burst timing</title>
+<desc id="desc">An illustrative four-beat write and read to the same active row, with cycle-aligned commands, addresses and data. X marks an undefined value and Z marks a high-impedance bus.</desc>
+<rect width="518.74" height="289.134" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="9" y="15" font-size="8.1" text-anchor="start" fill="#202D39" font-weight="bold" xml:space="preserve">2T0C memory interface burst timing</text>
+<rect x="73" y="28" width="61.941" height="14" rx="0" fill="#EAF3F8" stroke="none" stroke-width="0.6"/>
+<path d="M 73,28 134.941,28" stroke="#17628E" stroke-width="0.72" fill="none"/>
+<text x="103.971" y="37.2" font-size="6.5" text-anchor="middle" fill="#17628E" font-weight="bold" xml:space="preserve">Activate</text>
+<rect x="134.941" y="28" width="105.432" height="14" rx="0" fill="#F8EFE4" stroke="none" stroke-width="0.6"/>
+<path d="M 134.941,28 240.373,28" stroke="#A75224" stroke-width="0.72" fill="none"/>
+<text x="187.657" y="37.2" font-size="6.5" text-anchor="middle" fill="#A75224" font-weight="bold" xml:space="preserve">Write burst</text>
+<rect x="240.373" y="28" width="79.074" height="14" rx="0" fill="#F2F5F7" stroke="none" stroke-width="0.6"/>
+<path d="M 240.373,28 319.448,28" stroke="#526473" stroke-width="0.72" fill="none"/>
+<text x="279.91" y="37.2" font-size="6.5" text-anchor="middle" fill="#526473" font-weight="bold" xml:space="preserve">Write recovery</text>
+<rect x="319.448" y="28" width="52.716" height="14" rx="0" fill="#E9F4F1" stroke="none" stroke-width="0.6"/>
+<path d="M 319.448,28 372.164,28" stroke="#007C75" stroke-width="0.72" fill="none"/>
+<text x="345.806" y="37.2" font-size="6.5" text-anchor="middle" fill="#007C75" font-weight="bold" xml:space="preserve">Read latency</text>
+<rect x="372.164" y="28" width="105.432" height="14" rx="0" fill="#F1EEF7" stroke="none" stroke-width="0.6"/>
+<path d="M 372.164,28 477.596,28" stroke="#625185" stroke-width="0.72" fill="none"/>
+<text x="424.88" y="37.2" font-size="6.5" text-anchor="middle" fill="#625185" font-weight="bold" xml:space="preserve">Read burst</text>
+<rect x="477.596" y="28" width="22.404" height="14" rx="0" fill="#F2F5F7" stroke="none" stroke-width="0.6"/>
+<path d="M 477.596,28 500,28" stroke="#526473" stroke-width="0.72" fill="none"/>
+<text x="488.798" y="37.2" font-size="6.5" text-anchor="middle" fill="#526473" font-weight="bold" xml:space="preserve">Idle</text>
+<path d="M 82.225,59 134.941,59" stroke="#17628E" stroke-width="0.7" fill="none"/>
+<path d="M 131.641,60.584 134.941,59 131.641,57.416" stroke="#17628E" stroke-width="0.7" fill="none"/>
+<path d="M 85.525,60.584 82.225,59 85.525,57.416" stroke="#17628E" stroke-width="0.7" fill="none"/>
+<text x="108.583" y="55" font-size="6.4" text-anchor="middle" fill="#17628E" xml:space="preserve"><tspan font-style="italic" font-size="6.4">t</tspan><tspan font-style="normal" font-size="4.992" baseline-shift="sub">RCD</tspan></text>
+<path d="M 240.373,59 319.448,59" stroke="#A75224" stroke-width="0.7" fill="none"/>
+<path d="M 316.148,60.584 319.448,59 316.148,57.416" stroke="#A75224" stroke-width="0.7" fill="none"/>
+<path d="M 243.673,60.584 240.373,59 243.673,57.416" stroke="#A75224" stroke-width="0.7" fill="none"/>
+<text x="279.91" y="55" font-size="6.4" text-anchor="middle" fill="#A75224" xml:space="preserve"><tspan font-style="italic" font-size="6.4">t</tspan><tspan font-style="normal" font-size="4.992" baseline-shift="sub">WR</tspan></text>
+<path d="M 319.448,64 372.164,64" stroke="#625185" stroke-width="0.7" fill="none"/>
+<path d="M 368.864,65.584 372.164,64 368.864,62.416" stroke="#625185" stroke-width="0.7" fill="none"/>
+<path d="M 322.748,65.584 319.448,64 322.748,62.416" stroke="#625185" stroke-width="0.7" fill="none"/>
+<text x="345.806" y="60" font-size="6.4" text-anchor="middle" fill="#625185" xml:space="preserve"><tspan font-style="italic" font-size="6.4">t</tspan><tspan font-style="normal" font-size="4.992" baseline-shift="sub">RL</tspan></text>
+<path d="M 73,103 500,103" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 73,130 500,130" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 73,159 500,159" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 73,188 500,188" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 73,217 500,217" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 73,246 500,246" stroke="#E3E9EF" stroke-width="0.46" fill="none"/>
+<path d="M 82.225,77.8 82.225,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="82.225" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T0</text>
+<path d="M 108.583,77.8 108.583,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="108.583" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T1</text>
+<path d="M 134.941,77.8 134.941,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="134.941" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T2</text>
+<path d="M 161.299,77.8 161.299,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="161.299" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T3</text>
+<path d="M 187.657,77.8 187.657,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="187.657" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T4</text>
+<path d="M 214.015,77.8 214.015,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="214.015" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T5</text>
+<path d="M 240.373,77.8 240.373,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="240.373" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T6</text>
+<path d="M 266.731,77.8 266.731,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="266.731" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T7</text>
+<path d="M 293.09,77.8 293.09,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="293.09" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T8</text>
+<path d="M 319.448,77.8 319.448,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="319.448" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T9</text>
+<path d="M 345.806,77.8 345.806,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="345.806" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T10</text>
+<path d="M 372.164,77.8 372.164,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="372.164" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T11</text>
+<path d="M 398.522,77.8 398.522,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="398.522" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T12</text>
+<path d="M 424.88,77.8 424.88,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="424.88" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T13</text>
+<path d="M 451.238,77.8 451.238,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="451.238" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T14</text>
+<path d="M 477.596,77.8 477.596,271" stroke="#CCD5DE" stroke-width="0.48" fill="none" stroke-dasharray="1.35 2.4"/>
+<text x="477.596" y="74" font-size="5.9" text-anchor="middle" fill="#526473" xml:space="preserve">T15</text>
+<text x="64" y="90.7" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">CLK</text>
+<path d="M 73,95 81.909,95 82.542,82 95.088,82 95.721,95 108.267,95 108.9,82 121.446,82 122.079,95 134.625,95 135.258,82 147.804,82 148.437,95 160.983,95 161.616,82 174.162,82 174.795,95 187.341,95 187.974,82 200.52,82 201.153,95 213.699,95 214.332,82 226.878,82 227.511,95 240.057,95 240.69,82 253.236,82 253.869,95 266.415,95 267.048,82 279.594,82 280.227,95 292.773,95 293.406,82 305.952,82 306.585,95 319.131,95 319.764,82 332.31,82 332.943,95 345.489,95 346.122,82 358.668,82 359.301,95 371.847,95 372.48,82 385.026,82 385.659,95 398.205,95 398.838,82 411.384,82 412.017,95 424.563,95 425.196,82 437.742,82 438.375,95 450.921,95 451.554,82 464.1,82 464.733,95 477.279,95 477.912,82 490.458,82 491.091,95 500,95" stroke="#202D39" stroke-width="1" fill="none"/>
+<text x="64" y="118.2" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">CS_N</text>
+<path d="M 73,110 81.909,110 82.542,122 477.279,122 477.912,110 500,110" stroke="#202D39" stroke-width="1" fill="none"/>
+<text x="64" y="146.7" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">CMD[2:0]</text>
+<defs>
+<pattern id="bus-unknown-74" patternUnits="userSpaceOnUse" width="3.2" height="3.2" patternTransform="rotate(45)"><rect width="3.2" height="3.2" fill="#F6F8FA"/><path d="M 0,0 V 3.2" stroke="#DCE3E9" stroke-width="0.62"/></pattern>
+</defs>
+<path d="M 73,137 80.625,137 82.225,144.5 80.625,152 73,152 Z" stroke="#ABB6BE" stroke-width="0.72" fill="url(#bus-unknown-74)" fill-opacity="0.82"/>
+<path d="M 83.825,137 106.983,137 108.583,144.5 106.983,152 83.825,152 82.225,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="95.404" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">ACT</text>
+<path d="M 110.183,137 133.341,137 134.941,144.5 133.341,152 110.183,152 108.583,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="121.762" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">NOP</text>
+<path d="M 136.541,137 159.699,137 161.299,144.5 159.699,152 136.541,152 134.941,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="148.12" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">WR</text>
+<path d="M 162.899,137 317.848,137 319.448,144.5 317.848,152 162.899,152 161.299,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="240.373" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">NOP</text>
+<path d="M 321.048,137 344.206,137 345.806,144.5 344.206,152 321.048,152 319.448,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="332.627" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">RD</text>
+<path d="M 347.406,137 475.996,137 477.596,144.5 475.996,152 347.406,152 345.806,144.5 Z" stroke="#66819A" stroke-width="0.72" fill="#EAF0F6" fill-opacity="0.82"/>
+<text x="411.701" y="146.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">NOP</text>
+<path d="M 479.196,137 500,137 500,152 479.196,152 477.596,144.5 Z" stroke="#ABB6BE" stroke-width="0.72" fill="url(#bus-unknown-74)" fill-opacity="0.82"/>
+<text x="488.798" y="146.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">X</text>
+<text x="64" y="175.7" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">ADDR[7:0]</text>
+<path d="M 73,166 80.625,166 82.225,173.5 80.625,181 73,181 Z" stroke="#ABB6BE" stroke-width="0.72" fill="url(#bus-unknown-74)" fill-opacity="0.82"/>
+<path d="M 83.825,166 133.341,166 134.941,173.5 133.341,181 83.825,181 82.225,173.5 Z" stroke="#628C85" stroke-width="0.72" fill="#E9F4F1" fill-opacity="0.82"/>
+<text x="108.583" y="175.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">Row 0x1A</text>
+<path d="M 136.541,166 186.057,166 187.657,173.5 186.057,181 136.541,181 134.941,173.5 Z" stroke="#628C85" stroke-width="0.72" fill="#E9F4F1" fill-opacity="0.82"/>
+<text x="161.299" y="175.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">Col 0x04</text>
+<path d="M 189.257,166 317.848,166 319.448,173.5 317.848,181 189.257,181 187.657,173.5 Z" stroke="#ABB6BE" stroke-width="0.72" fill="url(#bus-unknown-74)" fill-opacity="0.82"/>
+<text x="253.552" y="175.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">X</text>
+<path d="M 321.048,166 370.564,166 372.164,173.5 370.564,181 321.048,181 319.448,173.5 Z" stroke="#628C85" stroke-width="0.72" fill="#E9F4F1" fill-opacity="0.82"/>
+<text x="345.806" y="175.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">Col 0x04</text>
+<path d="M 373.764,166 500,166 500,181 373.764,181 372.164,173.5 Z" stroke="#ABB6BE" stroke-width="0.72" fill="url(#bus-unknown-74)" fill-opacity="0.82"/>
+<text x="436.082" y="175.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">X</text>
+<text x="64" y="204.7" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">WDATA[31:0]</text>
+<path d="M 73,202.5 100.096,202.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<path d="M 107.846,202.5 134.941,202.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<text x="103.971" y="204.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">Z</text>
+<path d="M 136.541,195 159.699,195 161.299,202.5 159.699,210 136.541,210 134.941,202.5 Z" stroke="#9C7D59" stroke-width="0.72" fill="#F8EFE4" fill-opacity="0.82"/>
+<text x="148.12" y="204.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D0</text>
+<path d="M 162.899,195 186.057,195 187.657,202.5 186.057,210 162.899,210 161.299,202.5 Z" stroke="#9C7D59" stroke-width="0.72" fill="#F8EFE4" fill-opacity="0.82"/>
+<text x="174.478" y="204.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D1</text>
+<path d="M 189.257,195 212.415,195 214.015,202.5 212.415,210 189.257,210 187.657,202.5 Z" stroke="#9C7D59" stroke-width="0.72" fill="#F8EFE4" fill-opacity="0.82"/>
+<text x="200.836" y="204.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D2</text>
+<path d="M 215.615,195 238.773,195 240.373,202.5 238.773,210 215.615,210 214.015,202.5 Z" stroke="#9C7D59" stroke-width="0.72" fill="#F8EFE4" fill-opacity="0.82"/>
+<text x="227.194" y="204.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D3</text>
+<path d="M 240.373,202.5 366.312,202.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<path d="M 374.062,202.5 500,202.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<text x="370.187" y="204.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">Z</text>
+<text x="64" y="234.2" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">RD_VALID</text>
+<path d="M 371.847,238 372.48,226 477.279,226 477.912,238 Z" stroke="none" stroke-width="0.8" fill="#F1EEF7" fill-opacity="0.82"/>
+<path d="M 73,238 371.847,238 372.48,226 477.279,226 477.912,238 500,238" stroke="#625185" stroke-width="1" fill="none"/>
+<text x="64" y="261.7" font-size="6.6" text-anchor="end" fill="#202D39" xml:space="preserve">RDATA[31:0]</text>
+<path d="M 73,259.5 218.707,259.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<path d="M 226.457,259.5 372.164,259.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<text x="222.582" y="261.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">Z</text>
+<path d="M 373.764,252 396.922,252 398.522,259.5 396.922,267 373.764,267 372.164,259.5 Z" stroke="#82749C" stroke-width="0.72" fill="#F1EEF7" fill-opacity="0.82"/>
+<text x="385.343" y="261.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D0</text>
+<path d="M 400.122,252 423.28,252 424.88,259.5 423.28,267 400.122,267 398.522,259.5 Z" stroke="#82749C" stroke-width="0.72" fill="#F1EEF7" fill-opacity="0.82"/>
+<text x="411.701" y="261.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D1</text>
+<path d="M 426.48,252 449.638,252 451.238,259.5 449.638,267 426.48,267 424.88,259.5 Z" stroke="#82749C" stroke-width="0.72" fill="#F1EEF7" fill-opacity="0.82"/>
+<text x="438.059" y="261.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D2</text>
+<path d="M 452.838,252 475.996,252 477.596,259.5 475.996,267 452.838,267 451.238,259.5 Z" stroke="#82749C" stroke-width="0.72" fill="#F1EEF7" fill-opacity="0.82"/>
+<text x="464.417" y="261.67" font-size="6.2" text-anchor="middle" fill="#202D39" xml:space="preserve">D3</text>
+<path d="M 477.596,259.5 484.923,259.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<path d="M 492.673,259.5 500,259.5" stroke="#8996A1" stroke-width="0.7" fill="none"/>
+<text x="488.798" y="261.67" font-size="6.2" text-anchor="middle" fill="#526473" xml:space="preserve">Z</text>
+<text x="9" y="281" font-size="5.9" text-anchor="start" fill="#526473" xml:space="preserve">Illustrative interface · CS_N active low</text>
+<text x="500" y="281" font-size="5.9" text-anchor="end" fill="#526473" xml:space="preserve">X  undefined     Z  high impedance</text>
+</g>
+</svg>
