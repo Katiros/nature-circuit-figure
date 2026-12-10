@@ -146,9 +146,11 @@ class Figure:
             for fragment, style, shift in value:
                 fragment_size = size * 0.78 if shift else size
                 width += measure(fragment, fragment_size, style)
+                # Explicit offsets match Chromium's Arial baselines across renderers.
+                baseline_shift = {"sub": -0.44 * size, "super": 0.43 * size}.get(shift, shift or None)
                 attrs = attributes(dict(font_style="italic" if style == "italic" else "normal",
                                         font_weight="bold" if style == "bold" else None,
-                                        font_size=fragment_size, baseline_shift=shift or None))
+                                        font_size=fragment_size, baseline_shift=baseline_shift))
                 spans.append(f"<tspan {attrs}>{escape(fragment)}</tspan>")
             content = "".join(spans)
             label = "".join(fragment for fragment, _, _ in value)

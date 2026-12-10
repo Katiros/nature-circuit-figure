@@ -40,10 +40,10 @@ Clone the repository, then copy the entire `nature-circuit-figure` directory int
 ```sh
 git clone https://github.com/Katiros/nature-circuit-figure.git
 cd nature-circuit-figure
-python -m pip install "Pillow>=10.1"
+python -m pip install "Pillow>=10.1" "resvg-py>=0.5.0"
 ```
 
-Use Python 3.11 or later. PNG and PDF export need Edge or a Chromium-based browser. Set `CIRCUIT_FIGURE_BROWSER` to the browser executable if the renderer cannot find it.
+Use Python 3.11 or later. PNG export uses resvg-py with local system fonts and falls back to Edge or Chromium when resvg-py is absent. Vector PDF export uses Edge or Chromium. Set `CIRCUIT_FIGURE_BROWSER` to select the browser executable.
 
 ## Quick start
 

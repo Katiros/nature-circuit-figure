@@ -16,7 +16,7 @@ Use the supplied Python renderer to compose a figure from circuit pins and sampl
 
 ## Local CLI
 
-Run from the skill directory with Python 3.11 or newer, Pillow 10.1 or newer, and local Edge/Chromium for PNG or PDF. The renderer detects the standard Windows install. Set `CIRCUIT_FIGURE_BROWSER` to an executable path for a custom installation. The SVG path uses Python and Pillow text metrics.
+Run from the skill directory with Python 3.11 or newer and Pillow 10.1 or newer. Install `resvg-py>=0.5.0` for browser-free PNG export with system fonts. Edge or Chromium handles PDF export and serves as the PNG fallback when resvg-py is absent. The renderer detects standard Windows browser installations. Set `CIRCUIT_FIGURE_BROWSER` to select a browser executable. SVG export uses Python and Pillow text metrics.
 
 ```powershell
 python scripts/draw.py examples
